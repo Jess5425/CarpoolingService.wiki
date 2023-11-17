@@ -12,12 +12,15 @@ Jéssica Jiménez Ureña - 2023074492
 
 Adrián Castro Robles - 2022058040
 
-Profesor: Leonardo Araya Martinez.
+Profesor: 
 
-***
+Leonardo Araya Martinez.
+
+Proyecto #3:
 
 _Carpooling_
 
+***
 
 # Proyecto 3: _Carpooling_
 
