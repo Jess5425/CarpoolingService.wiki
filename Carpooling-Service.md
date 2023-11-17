@@ -1,4 +1,4 @@
-``Instituto Tecnológico de Costa Rica``
+Instituto Tecnológico de Costa Rica
 
 Algoritmos y Estructuras de datos I
 
@@ -17,7 +17,7 @@ Profesor: Leonardo Araya Martinez.
 Carpooling
 
 
-# Proyecto 3: Carpooling
+# Proyecto 3: _Carpooling_
 
 # Documentación
 
@@ -43,9 +43,9 @@ Este prototipo estará compuesto por los siguientes elementos:
 
 ## b. Descripción de las estructuras de datos desarrolladas:
 
-* Graph (Grafo): Se utiliza una estructura de grafo para representar el mapa del prototipo, donde cada destino es un nodo y las vías de comunicación entre ellos son aristas. Cada nodo del grafo almacena la información sobre su posición en el mapa y las aristas contienen la información de la distancia entre los destinos. Implementando como una matriz de adyacencia, donde cada nodo representa un destino y las aristas representan las conexiones entre destinos.
-* Node (Nodo): Representa un destino en el mapa y contiene información sobre su posición y las vías de comunicación con otros destinos.
-* User (Usuario): Representa a un usuario en el sistema, ya sea un empleado o un conductor. Contiene información como el identificador de empleado, ubicación y lista de amigos. Se implementa en una estructura que contiene campos para cada uno de los atributos mencionados.
+* _Graph_ (Grafo): Se utiliza una estructura de grafo para representar el mapa del prototipo, donde cada destino es un nodo y las vías de comunicación entre ellos son aristas. Cada nodo del grafo almacena la información sobre su posición en el mapa y las aristas contienen la información de la distancia entre los destinos. Implementando como una matriz de adyacencia, donde cada nodo representa un destino y las aristas representan las conexiones entre destinos.
+* _Node_ (Nodo): Representa un destino en el mapa y contiene información sobre su posición y las vías de comunicación con otros destinos.
+* _User _(Usuario): Representa a un usuario en el sistema, ya sea un empleado o un conductor. Contiene información como el identificador de empleado, ubicación y lista de amigos. Se implementa en una estructura que contiene campos para cada uno de los atributos mencionados.
 * Mapa: El mapa es una representación del entorno de la empresa, con nodos que representan destinos y aristas que indican las vías de comunicación. Se basa  en la estructura de grafo mencionada anteriormente.
 * Viaje: Almacena la información relacionada con un viaje específico, como el conductor, los pasajeros, la ruta, la cantidad de espacios disponibles en el vehículo, etc. Se implementa en una estructura que contiene campos para cada elemento relevante del viaje
 
