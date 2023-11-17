@@ -8,6 +8,8 @@ Joseph Piedra Montero
 
 Ignacio Astúa Rodríguez
 
+Jéssica Jiménez Ureña, carnet: 2023074492
+
 
 
 
@@ -15,5 +17,5 @@ Proyecto 3: Carpooling
 
 Profesor: Leonardo Araya Martinez.
 
-Descripción del probelema:
+Descripción del problema:
 Se debe realizar una aplicación para dispositivos móviles que 
