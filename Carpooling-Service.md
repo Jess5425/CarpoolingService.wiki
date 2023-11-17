@@ -14,7 +14,7 @@ Adrián Castro Robles - 2022058040
 
 Profesor: Leonardo Araya Martinez.
 
-Carpooling
+_Carpooling_
 
 
 # Proyecto 3: _Carpooling_
@@ -23,7 +23,7 @@ Carpooling
 
 ## a. Descripción del problema:
 
-Una empresa ha decidido implementar un sistema para contribuir con la solución del problema de disponibilidad de espacios de parqueo en su sede central. Para esto ha iniciado un proyecto que consiste en una aplicación mobile que tiene por fin motivar el Carpooling entre sus empleados y disminuir la cantidad de vehículos en el recinto.
+Una empresa ha decidido implementar un sistema para contribuir con la solución del problema de disponibilidad de espacios de parqueo en su sede central. Para esto ha iniciado un proyecto que consiste en una aplicación mobile que tiene por fin motivar el _Carpooling_ entre sus empleados y disminuir la cantidad de vehículos en el recinto.
 
 Esta aplicación debe permitir que los empleados que cuentan con un vehículo para trasladarse a la empresa indiquen si cuentan con espacios disponibles y que los empleados que requieren transporte registren su requerimiento. Con base en esta información, el sistema debe seleccionar dos opciones:
 
@@ -53,5 +53,5 @@ Este prototipo estará compuesto por los siguientes elementos:
 
 * Dijkstra para calcular la ruta más corta: Se utiliza el algoritmo de Dijkstra para encontrar la ruta más corta entre dos nodos en el grafo, considerando las distancias entre destinos. El resultado es una lista de nodos que forman la ruta más corta.
 * Insertion Sort para el Top 5 de conductores: Se utiliza el algoritmo de ordenamiento Insertion Sort para ordenar la lista de conductores según la cantidad de viajes realizados. El resultado es una lista de los 5 conductores con más viajes, ordenados de mayor a menor.
-* Algoritmo para Gestión de Rutas de Carpooling: Determinar la mejor ruta para el conductor, ya sea con o sin desvíos. Se utiliza Dijkstra para calcular la ruta más corta sin desvíos o se adapta Dijkstra para considerar la recogida de amigos seleccionados por el conductor.
+* Algoritmo para Gestión de Rutas de _Carpooling_: Determinar la mejor ruta para el conductor, ya sea con o sin desvíos. Se utiliza Dijkstra para calcular la ruta más corta sin desvíos o se adapta Dijkstra para considerar la recogida de amigos seleccionados por el conductor.
 * Algoritmo para Calcular ETA: Calcular el tiempo estimado para llegar a la empresa desde la ubicación actual del conductor. Se puede utiliza la velocidad promedio del conductor y la distancia total de la ruta para estimar el tiempo de llegada
