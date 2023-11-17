@@ -46,7 +46,9 @@ usabilidad de la versión final del producto.
 Este prototipo estará compuesto por los siguientes elementos:
 
 * ➔ EmployeeApp: Aplicación mobile para uso de los empleados sin vehículo.
+
 * ➔ DriverApp: Aplicación mobile que usan los empleados que tienen vehículos.
+
 * ➔ CarpoolingServer: Encargado de gestionar toda la lógica del sistema.
 
 
