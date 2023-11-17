@@ -14,12 +14,13 @@ Adrián Castro Robles - 2022058040
 
 Profesor: Leonardo Araya Martinez.
 
+***
+
 _Carpooling_
 
 
 # Proyecto 3: _Carpooling_
 
-# Documentación
 
 ## a. Descripción del problema:
 
