@@ -10,6 +10,8 @@ Ignacio Astúa Rodríguez
 
 Jéssica Jiménez Ureña, carnet: 2023074492
 
+Adrián Castro Robles - 2022058040
+
 
 
 
