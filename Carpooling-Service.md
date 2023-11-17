@@ -1,3 +1,4 @@
+***
 Instituto Tecnológico de Costa Rica
 
 Algoritmos y Estructuras de datos I
@@ -16,9 +17,7 @@ Profesor:
 
 Leonardo Araya Martinez.
 
-Proyecto #3:
-
-_Carpooling_
+Proyecto #3 _Carpooling_
 
 ***
 
