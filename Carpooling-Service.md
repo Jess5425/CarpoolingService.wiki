@@ -19,42 +19,31 @@ Carpooling
 
 # Proyecto 3: Carpooling
 
-
-
 # Documentación
 
 ## a. Descripción del problema:
 
-Una empresa ha decidido implementar un sistema para contribuir con la solución del problema de
-disponibilidad de espacios de parqueo en su sede central. Para esto ha iniciado un proyecto que
-consiste en una aplicación mobile que tiene por fin motivar el Carpooling entre sus empleados y
-disminuir la cantidad de vehículos en el recinto.
+Una empresa ha decidido implementar un sistema para contribuir con la solución del problema de disponibilidad de espacios de parqueo en su sede central. Para esto ha iniciado un proyecto que consiste en una aplicación mobile que tiene por fin motivar el Carpooling entre sus empleados y disminuir la cantidad de vehículos en el recinto.
 
-Esta aplicación debe permitir que los empleados que cuentan con un vehículo para trasladarse a la
-empresa indiquen si cuentan con espacios disponibles y que los empleados que requieren transporte
-registren su requerimiento. Con base en esta información, el sistema debe seleccionar dos opciones:
+Esta aplicación debe permitir que los empleados que cuentan con un vehículo para trasladarse a la empresa indiquen si cuentan con espacios disponibles y que los empleados que requieren transporte registren su requerimiento. Con base en esta información, el sistema debe seleccionar dos opciones:
 
-1. la aplicación determina cuales empleados estarán en la ruta para que el empleado-conductor
-los pueda recoger
-2. el conductor selecciona los pasajeros que trasladará con base en la información que tiene
-registrada. El sistema calcula la mejor ruta para pasar por los empleados y llegar a la empresa.
+1. La aplicación determina cuales empleados estarán en la ruta para que el empleado-conductor los pueda recoger
+2. El conductor selecciona los pasajeros que trasladará con base en la información que tiene registrada. El sistema calcula la mejor ruta para pasar por los empleados y llegar a la empresa.
 
-Como parte del proyecto la empresa ha solicitado la implementación de un prototipo que simule el
-funcionamiento de la aplicación. Lo anterior tiene por fin validar con los empleados aspectos de
-usabilidad de la versión final del producto.
+Como parte del proyecto la empresa ha solicitado la implementación de un prototipo que simule el funcionamiento de la aplicación. Lo anterior tiene por fin validar con los empleados aspectos de usabilidad de la versión final del producto.
 
 Este prototipo estará compuesto por los siguientes elementos:
 
-* ➔ EmployeeApp: Aplicación mobile para uso de los empleados sin vehículo.
+* EmployeeApp: Aplicación mobile para uso de los empleados sin vehículo.
 
-* ➔ DriverApp: Aplicación mobile que usan los empleados que tienen vehículos.
+* DriverApp: Aplicación mobile que usan los empleados que tienen vehículos.
 
-* ➔ CarpoolingServer: Encargado de gestionar toda la lógica del sistema.
+* CarpoolingServer: Encargado de gestionar toda la lógica del sistema.
 
 
 ## b. Descripción de las estructuras de datos desarrolladas:
 
-* Graph (Grafo): Se utiliza una estructura de grafo para representar el mapa del prototipo, donde cada destino es un nodo y las vías de comunicación entre ellos son aristas. Cada nodo del grafo almacena la información sobre su posición en el mapa y las aristas contienen la información de la distancia entre los destinos. Puede ser implementado como una matriz de adyacencia, donde cada nodo representa un destino y las aristas representan las conexiones entre destinos.
+* Graph (Grafo): Se utiliza una estructura de grafo para representar el mapa del prototipo, donde cada destino es un nodo y las vías de comunicación entre ellos son aristas. Cada nodo del grafo almacena la información sobre su posición en el mapa y las aristas contienen la información de la distancia entre los destinos. Implementando como una matriz de adyacencia, donde cada nodo representa un destino y las aristas representan las conexiones entre destinos.
 * Node (Nodo): Representa un destino en el mapa y contiene información sobre su posición y las vías de comunicación con otros destinos.
 * User (Usuario): Representa a un usuario en el sistema, ya sea un empleado o un conductor. Contiene información como el identificador de empleado, ubicación y lista de amigos. Se implementa en una estructura que contiene campos para cada uno de los atributos mencionados.
 * Mapa: El mapa es una representación del entorno de la empresa, con nodos que representan destinos y aristas que indican las vías de comunicación. Se basa  en la estructura de grafo mencionada anteriormente.
